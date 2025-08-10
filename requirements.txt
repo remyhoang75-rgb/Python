@@ -1,0 +1,5 @@
+pytest
+coverage
+ruff
+black
+pre-commit
